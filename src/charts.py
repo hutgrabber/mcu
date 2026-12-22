@@ -22,7 +22,7 @@ phases=[
  dict(n=3,years='2016 to 2019',peak='Avengers: Endgame',sum="The Avengers split over government control and Thanos wipes out half of all life. Five years later the survivors travel through time to undo it, at the cost of Tony Stark and Natasha Romanoff."),
  dict(n=4,years='2021 to 2022',peak='Doctor Strange in the Multiverse of Madness',sum="The world adjusts to everyone's return, new heroes take up old names, Loki breaks the single timeline into a multiverse, and Doctor Strange's spells pull in other universes."),
  dict(n=5,years='2023 to 2025',peak='Thunderbolts*',sum="Kang the Conqueror appears, the Fox mutant universe joins the multiverse, Sam Wilson becomes Captain America, and a team of misfits becomes the New Avengers as other worlds start arriving."),
- dict(n=6,years='2025 to 2027',peak='Avengers: Doomsday and Secret Wars',sum="The Fantastic Four cross over from their own universe, Spider-Man meets the mutant Jean Grey, Vision reunites with his sons, and Doctor Doom faces heroes from three universes in Avengers: Doomsday."),
+ dict(n=6,years='2025 to 2027',peak='Avengers: Doomsday and Secret Wars',sum="The Fantastic Four cross over from their own universe, Spider-Man meets the mutant Jean Grey, Vision reunites with his sons, and in Avengers: Doomsday Doctor Doom defeats heroes from three universes and rules over a new world he forged from their remains."),
 ]
 
 stones=dict(key='stones',chip='The Infinity Stones',title='The six Infinity Stones',type='flow',noHead=True,
@@ -53,10 +53,10 @@ spider=dict(key='spider',chip='How the Spider-Man films connect',title='How the 
         N('h3',2,5,47,n="Peter turns to dust, then returns."),N('h4',2,6,48,n="Mysterio reveals who Peter is."),N('v2',3,6,55,n="Credits: pulled into the main universe."),
         N('h5',2,7,49,n="All three Peters meet. The world forgets Peter Parker."),
         N('v3',3,8,56,n="The Vulture lands in this world."),N('h6',2,8,50,n="Peter meets the mutant Jean Grey."),N('v4',3,9,58,n="Venom dies; Knull waits."),
-        N('d',2,9,38,n="Spider-Man's role not announced.")],
+        N('d',2,9,38,n="Seen among Doctor Doom's captives.")],
  links=[L('s1','s2'),L('s2','s3'),L('a1','a2'),L('h1','h2'),L('h2','h3'),L('h3','h4'),L('h4','h5'),L('v1','v2'),
         L('s3','h5','Villains and Tobey'),L('a2','h5','Villains and Andrew'),L('v2','h5','Eddie pulled in'),
-        L('h5','v3','Vulture thrown out, Eddie sent home',color=TEAL),L('v3','v4'),L('h5','h6'),L('h6','d',future=True)])
+        L('h5','v3','Vulture thrown out, Eddie sent home',color=TEAL),L('v3','v4'),L('h5','h6'),L('h6','d')])
 
 sony=dict(key='sony',chip="How Sony's universe connects",title="How Venom's world touches the main universe",type='flow',
  intro="Only two crossings matter: Eddie Brock's trip through Spider-Man: No Way Home, and the Vulture being thrown into Morbius's world.",
@@ -77,10 +77,10 @@ wanda=dict(key='wanda',chip='The Wanda, Vision and Agatha trilogy',title="The st
         N('mm',0,6,27,n="Wanda hunts other universes for her sons, then destroys the Darkhold."),
         N('ag',1,6,72,n="Billy is reborn. Agatha returns as a ghost to help find Tommy."),
         N('vq',2,7,79,n="Vision beats the man behind Ultron's face and reunites with Tommy and Billy. Credits: Doctor Doom wakes Wanda."),
-        N('dm',0,8,38,span=3,n="Wanda returns, in Doctor Doom's hands.")],
+        N('dm',0,8,38,span=3,n="Doctor Doom takes Wanda's power and holds her captive.")],
  links=[L('ws','ao'),L('ao','cw'),L('cw','iw'),L('iw','eg',color=RED),L('eg','wv',color=RED),
         L('wv','mm','The Darkhold',color=RED),L('wv','ag','Agatha trapped as Agnes',color=VIO),L('wv','vq','White Vision flies off',color=GOLD),
-        L('ag','vq','Searching for Tommy',color=VIO),L('mm','dm','Doom wakes Wanda',future=True,color=RED),L('vq','dm',future=True)])
+        L('ag','vq','Searching for Tommy',color=VIO),L('mm','dm','Doom wakes Wanda',color=RED),L('vq','dm')])
 
 street=dict(key='street',chip='The street-level shows',title='From Netflix to Disney+: Daredevil and the street-level heroes',type='flow',
  intro="The Netflix shows became official in 2024. The same actors carry their characters into the main universe.",
@@ -107,7 +107,7 @@ loki=dict(key='loki',chip='Loki and the multiverse',title='How the multiverse op
         N('ka',0,6,None,t='Kang dropped',s='December 2023',n="Marvel parts ways with actor Jonathan Majors.",color=GRAY),
         N('ma',1,6,32,n="Monica is trapped in an X-Men universe."),N('dw',1,7,33,n="The Fox universe joins the multiverse."),
         N('bw',1,8,34,n="Credits: other worlds are coming."),N('tb',1,9,35,n="Credits: a ship from another universe arrives."),
-        N('fs',1,10,36,n="Credits: Doctor Doom appears."),N('dm',1,11,38,n="Doctor Doom against three universes."),N('sw',1,12,39)],
+        N('fs',1,10,36,n="Credits: Doctor Doom appears."),N('dm',1,11,38,n="Doom kills Loki and remakes the multiverse as Battleworld."),N('sw',1,12,39)],
  links=[L('eg','l1','Loki arrested by the Time Variance Authority'),L('l1','nw'),L('nw','mm'),L('mm','qm'),L('qm','l2'),L('l2','ma'),L('qm','ka',future=True,color=GRAY),
         L('ma','dw'),L('dw','bw'),L('bw','tb'),L('tb','fs'),L('fs','dm'),L('dm','sw',future=True),L('ka','dm','Replaced by Doctor Doom',future=True,color=GRAY)])
 
@@ -121,9 +121,9 @@ xmen=dict(key='xmen',chip='How the X-Men films connect',title='Two timelines and
         N('mz',2,7,65,n="Kamala has a mutation."),N('mo',2,8,27,n="Professor X of another universe."),N('wf',2,9,29,n="Namor calls himself a mutant."),N('mr',2,10,32,n="Credits: Beast."),
         N('dw',1,13,105,span=2,n="Deadpool's universe is saved and joins the multiverse."),
         N('bn',2,14,37,n="Jean Grey arrives in the main universe."),
-        N('dm',0,15,38,span=3,n="The original X-Men join the Avengers against Doctor Doom.")],
+        N('dm',0,15,38,span=3,n="The original X-Men join the fight against Doctor Doom. Cyclops, Beast and Nightcrawler die.")],
  links=[L('fc','or',color=GOLD),L('or','xm'),L('xm','x2'),L('x2','ls'),L('ls','wo'),L('wo','df'),L('df','ap','History rewritten',color=SKY),L('ap','dp'),L('dp','d1'),L('d1','d2'),L('d2','nm'),L('nm','lo'),
-        L('lo','dw','Logan is the anchor'),L('mz','mo'),L('mo','wf'),L('wf','mr'),L('mr','dw',color=ORA),L('dw','bn',color=ORA),L('bn','dm',future=True),L('dw','dm',future=True,color=SKY)])
+        L('lo','dw','Logan is the anchor'),L('mz','mo'),L('mo','wf'),L('wf','mr'),L('mr','dw',color=ORA),L('dw','bn',color=ORA),L('bn','dm'),L('dw','dm',color=SKY)])
 
 ff=dict(key='ff',chip='How the Fantastic Four films connect',title='Five Fantastic Fours, one crossing',type='flow',
  intro="The early films are separate. The Marvel Studios family lives in its own universe until their ship crosses into the main one.",
@@ -132,7 +132,7 @@ ff=dict(key='ff',chip='How the Fantastic Four films connect',title='Five Fantast
         N('f07',0,2,109,n="Galactus and the Silver Surfer."),N('f15',0,3,110,n="A standalone reboot."),
         N('mm',1,1,27,n="An alternate Reed Richards."),N('dw',1,2,33,n="Fox's Johnny Storm returns in the Void."),
         N('fs',1,3,111,n="Franklin is born. Credits: Doctor Doom."),N('tb',1,4,35,n="Credits: their ship enters the main universe."),
-        N('dm',1,5,38),N('sw',1,6,39)],
+        N('dm',1,5,38,n="The family ends up serving Doctor Doom."),N('sw',1,6,39)],
  links=[L('f05','f07'),L('f05','dw','Chris Evans returns'),L('mm','dw'),L('dw','fs'),L('fs','tb'),L('tb','dm'),L('dm','sw',future=True)])
 
 routes=[
@@ -146,7 +146,6 @@ routes=[
       intro="Their whole story in nine stops, ending where the last VisionQuest credits scene points: Avengers: Doomsday."),
 ]
 soon=[
- dict(date='2026-12-18',title='Avengers: Doomsday',kind='Film',e=38,note="Doctor Doom against the Avengers, the Fantastic Four and the X-Men. Tickets are on sale."),
  dict(date='2027-03-01',month=True,title='Daredevil: Born Again, Season 3',kind='Show',note="Reported to be the final season."),
  dict(date='2027-06-18',title='Spider-Man: Beyond the Spider-Verse',kind='Film',e=53,note="The end of Miles Morales's animated trilogy, from Sony."),
  dict(date='2027-12-17',title='Avengers: Secret Wars',kind='Film',e=39,note="The end of the Multiverse Saga."),
