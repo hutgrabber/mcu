@@ -73,7 +73,7 @@ test("a season shows its episodes' average, and an unreleased film says when rat
   await expect(page.locator("#d-body .rate.imdb p")).toContainText("Average of 6 episodes");
   await expect(page.locator("#d-body .rate.none")).toBeVisible();
   await page.keyboard.press("Escape");
-  await open(page, "/#t=avengersdoomsday-2026");
+  await open(page, "/#t=avengerssecretwars-2027");
   await expect(page.locator("#d-body .d-rate-none")).toHaveText("Ratings arrive once it's out.");
 });
 
